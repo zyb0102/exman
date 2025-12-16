@@ -1,0 +1,15 @@
+{
+	"fixed": {
+		"file_version": "1.0.0"
+	},
+	"info": {
+		"0000": {
+			"ProductVersion": "1.0.0",
+			"CompanyName": "ZYB",
+			"FileDescription": "一个windows程序管理面板",
+			"LegalCopyright": "© 2025, ZYB",
+			"ProductName": "ZYB",
+			"Comments": "这是一个windows程序管理面板"
+		}
+	}
+}
